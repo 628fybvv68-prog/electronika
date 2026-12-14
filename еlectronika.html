@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electronika - Магазин електроніки</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf4ff;
+    color: #172b4d;
+}
+
+header {
+    background: #102d59;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #8fc5ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #174b89, #398bd4);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background: white;
+    color: #174b89;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    width: 250px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #c8d8ed;
+}
+
+.product img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product h3 {
+    margin-bottom: 12px;
+}
+
+.product p {
+    color: #527092;
+    line-height: 1.5;
+}
+
+.video-section {
+    background: #dceaff;
+    text-align: center;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+    background: #102d59;
+}
+
+.video-section p {
+    margin-top: 15px;
+    color: #527092;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #102d59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚡ ELECTRONIKA</div>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#products">Товари</a>
+        <a href="#video">Відео</a>
+        <a href="#about">Про нас</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Світ сучасної електроніки</h1>
+    <p>Технології, які роблять життя простішим!</p>
+    <a href="#products">Переглянути товари</a>
+</div>
+
+<section id="products">
+    <h2>Наші товари</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Смартфон">
+            <h3>Смартфони</h3>
+            <p>Сучасні телефони для спілкування та розваг.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600" alt="Ноутбук">
+            <h3>Ноутбуки</h3>
+            <p>Зручні пристрої для роботи та навчання.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600" alt="Телевізор">
+            <h3>Телевізори</h3>
+            <p>Якісне зображення та цікаві розваги.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Навушники">
+            <h3>Навушники</h3>
+            <p>Насолоджуйтесь улюбленою музикою.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="video-section" id="video">
+    <h2>Відео про електроніку</h2>
+
+
+        <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/ВІДЕО_ID"
+    title="Відео про електроніку"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pvCehWdlT1A?si=PVM3EXW5KBVWnDDx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    
+
+    <p>Дізнавайтеся більше про сучасні технології!</p>
+</section>
+
+<section class="about" id="about">
+    <h2>Про нас</h2>
+
+    <p>
+        ELECTRONIKA — це магазин сучасної електроніки.
+        Ми пропонуємо широкий вибір техніки для навчання,
+        роботи та відпочинку. Наша мета — допомогти кожному
+        знайти потрібний пристрій і зробити життя комфортнішим.
+        Ми цінуємо якість, сучасні технології та наших клієнтів!
+    </p>
+</section>
+    <audio controls>
+        <source src="grand_project-toward-the-dream-uplifting-orchestral-adventure-full-2m52s-628698 (1).mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+    </audio>
+<footer>
+    <img src="bub.gif">
+</div>
+</footer>
+
+</body>
+</html>
